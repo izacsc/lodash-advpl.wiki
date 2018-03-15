@@ -1,6 +1,6 @@
 # Docs
 
-## “Array” Methods
+## "Array" Methods
 ### _:chunk(array, [size=1])
 
 Creates an array of elements split into groups the length of size. If array can't be split evenly, the final chunk will be the remaining elements.
@@ -112,7 +112,7 @@ _:dropRight({1, 2, 3}, 0)
 // => {1, 2, 3}
 ```
 
-### _:fill(array, value, [start=0], [end=array.length])
+### _:fill(array, value, [start=0], [end=Len(array)])
 
 Fills elements of array with value from start up to, but not including, end.
 
@@ -122,14 +122,14 @@ Note: This method mutates array.
 array (Array): The array to fill.  
 value (*): The value to fill array with.  
 [start=0] (number): The start position.  
-[end=array.length] (number): The end position.  
+[end=Len(array)] (number): The end position.  
 
 #### Returns
 (Array): Returns array.
 
 #### Example
 ```xBase
-array := {1, 2, 3}
+Local array := {1, 2, 3}
  
 _:fill(array, 'a')
 //array
@@ -141,7 +141,6 @@ _:fill(Array(3), 2)
 _:fill({4, 6, 8, 10}, '*', 2, 4)
 // => {4, '*', '*', 10}
 ```
-
 
 ### _:flatten(array)
 
