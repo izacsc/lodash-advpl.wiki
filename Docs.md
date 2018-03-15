@@ -129,7 +129,7 @@ value (*): The value to fill array with.
 
 #### Example
 ```xBase
-Local array := {1, 2, 3}
+array := {1, 2, 3}
  
 _:fill(array, 'a')
 //array
